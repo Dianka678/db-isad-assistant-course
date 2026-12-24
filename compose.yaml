@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: student
+      POSTGRES_DB: assistant
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Задайте DB_PASSWORD в .env}
+    ports:
+      - "127.0.0.1:55444:5432"
+    volumes:
+      - data:/var/lib/postgresql/data
+      - ./db:/docker-entrypoint-initdb.d:ro
+      - ./demo:/demo:ro
+      - ./docs:/docs:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U student -d assistant"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  app:
+    build: .
+    profiles: ["cli"]
+    environment:
+      PGHOST: db
+      PGDATABASE: assistant
+      PGUSER: student
+      PGPASSWORD: ${DB_PASSWORD}
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  data:

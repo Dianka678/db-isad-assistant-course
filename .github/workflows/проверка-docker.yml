@@ -1,0 +1,26 @@
+name: Проверка стенда
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run secrets:init
+      - run: docker compose up -d --wait db
+      - run: docker compose build app
+      - name: Ответ, источники и SQL-примеры
+        run: |
+          set -euo pipefail
+          docker compose run --rm app ask транзакция | grep -F 'стр. 4'
+          for file in 01-проверка-источников 02-проверка-представлений 03-запросы-для-защиты; do
+            docker compose exec -T db psql -X -v ON_ERROR_STOP=1 -U student -d assistant -f "/demo/$file.sql"
+          done
+          docker compose run --rm app recommend analyst | grep -F 'Отчёты по успеваемости'
+          docker compose run --rm app recommend developer | grep -F 'Личный кабинет'
+      - if: always()
+        run: docker compose down -v

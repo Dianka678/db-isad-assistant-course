@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1390 1160">
+<rect width="1390" height="1160" fill="#f7fafb"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="38" y="52" font-size="32" fill="#172f3c" font-weight="bold">База знаний учебного ассистента ИСАД</text>
+<text x="38" y="85" font-size="17" fill="#172f3c" font-weight="normal">Рабочая схема PostgreSQL   •   1 — родительская строка   ·   N — дочерние строки</text>
+<rect x="38" y="130" width="280" height="227" fill="white" stroke="#6f929c"/>
+<rect x="38" y="130" width="280" height="37" fill="#175568"/>
+<text x="50" y="155" font-size="19" fill="white" font-weight="bold">documents</text>
+<text x="50" y="190" font-size="16" fill="#172f3c" font-weight="normal">id</text>
+<text x="188" y="190" font-size="13" fill="#486575" font-weight="normal">bigint</text>
+<text x="263" y="190" font-size="12" fill="#8b4a18" font-weight="bold">PK</text>
+<text x="50" y="215" font-size="16" fill="#172f3c" font-weight="normal">portal_file_id</text>
+<text x="188" y="215" font-size="13" fill="#486575" font-weight="normal">uuid</text>
+<text x="263" y="215" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="50" y="240" font-size="16" fill="#172f3c" font-weight="normal">material_id</text>
+<text x="188" y="240" font-size="13" fill="#486575" font-weight="normal">integer</text>
+<text x="263" y="240" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="50" y="265" font-size="16" fill="#172f3c" font-weight="normal">title</text>
+<text x="188" y="265" font-size="13" fill="#486575" font-weight="normal">text</text>
+<text x="263" y="265" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="50" y="290" font-size="16" fill="#172f3c" font-weight="normal">version</text>
+<text x="188" y="290" font-size="13" fill="#486575" font-weight="normal">integer</text>
+<text x="263" y="290" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="50" y="315" font-size="16" fill="#172f3c" font-weight="normal">checksum</text>
+<text x="188" y="315" font-size="13" fill="#486575" font-weight="normal">text</text>
+<text x="263" y="315" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="50" y="340" font-size="16" fill="#172f3c" font-weight="normal">created_at</text>
+<text x="188" y="340" font-size="13" fill="#486575" font-weight="normal">timestamptz</text>
+<text x="263" y="340" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<rect x="383" y="130" width="280" height="202" fill="white" stroke="#6f929c"/>
+<rect x="383" y="130" width="280" height="37" fill="#175568"/>
+<text x="395" y="155" font-size="19" fill="white" font-weight="bold">chunks</text>
+<text x="395" y="190" font-size="16" fill="#172f3c" font-weight="normal">id</text>
+<text x="533" y="190" font-size="13" fill="#486575" font-weight="normal">bigint</text>
+<text x="608" y="190" font-size="12" fill="#8b4a18" font-weight="bold">PK</text>
+<text x="395" y="215" font-size="16" fill="#172f3c" font-weight="normal">document_id</text>
+<text x="533" y="215" font-size="13" fill="#486575" font-weight="normal">bigint</text>
+<text x="608" y="215" font-size="12" fill="#8b4a18" font-weight="bold">FK</text>
+<text x="395" y="240" font-size="16" fill="#172f3c" font-weight="normal">page</text>
+<text x="533" y="240" font-size="13" fill="#486575" font-weight="normal">integer</text>
+<text x="608" y="240" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="395" y="265" font-size="16" fill="#172f3c" font-weight="normal">ordinal</text>
+<text x="533" y="265" font-size="13" fill="#486575" font-weight="normal">integer</text>
+<text x="608" y="265" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="395" y="290" font-size="16" fill="#172f3c" font-weight="normal">content</text>
+<text x="533" y="290" font-size="13" fill="#486575" font-weight="normal">text</text>
+<text x="608" y="290" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="395" y="315" font-size="16" fill="#172f3c" font-weight="normal">search</text>
+<text x="533" y="315" font-size="13" fill="#486575" font-weight="normal">tsvector</text>
+<text x="608" y="315" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<rect x="728" y="130" width="280" height="152" fill="white" stroke="#6f929c"/>
+<rect x="728" y="130" width="280" height="37" fill="#175568"/>
+<text x="740" y="155" font-size="19" fill="white" font-weight="bold">chunk_embeddings</text>
+<text x="740" y="190" font-size="16" fill="#172f3c" font-weight="normal">chunk_id</text>
+<text x="878" y="190" font-size="13" fill="#486575" font-weight="normal">bigint</text>
+<text x="953" y="190" font-size="12" fill="#8b4a18" font-weight="bold">PK/FK</text>
+<text x="740" y="215" font-size="16" fill="#172f3c" font-weight="normal">model</text>
+<text x="878" y="215" font-size="13" fill="#486575" font-weight="normal">text</text>
+<text x="953" y="215" font-size="12" fill="#8b4a18" font-weight="bold">PK</text>
+<text x="740" y="240" font-size="16" fill="#172f3c" font-weight="normal">embedding</text>
+<text x="878" y="240" font-size="13" fill="#486575" font-weight="normal">real[]</text>
+<text x="953" y="240" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="740" y="265" font-size="16" fill="#172f3c" font-weight="normal">created_at</text>
+<text x="878" y="265" font-size="13" fill="#486575" font-weight="normal">timestamptz</text>
+<text x="953" y="265" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<rect x="1073" y="485" width="280" height="127" fill="white" stroke="#6f929c"/>
+<rect x="1073" y="485" width="280" height="37" fill="#175568"/>
+<text x="1085" y="510" font-size="19" fill="white" font-weight="bold">conversations</text>
+<text x="1085" y="545" font-size="16" fill="#172f3c" font-weight="normal">id</text>
+<text x="1223" y="545" font-size="13" fill="#486575" font-weight="normal">uuid</text>
+<text x="1298" y="545" font-size="12" fill="#8b4a18" font-weight="bold">PK</text>
+<text x="1085" y="570" font-size="16" fill="#172f3c" font-weight="normal">owner_id</text>
+<text x="1223" y="570" font-size="13" fill="#486575" font-weight="normal">text</text>
+<text x="1298" y="570" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="1085" y="595" font-size="16" fill="#172f3c" font-weight="normal">created_at</text>
+<text x="1223" y="595" font-size="13" fill="#486575" font-weight="normal">timestamptz</text>
+<text x="1298" y="595" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<rect x="728" y="485" width="280" height="202" fill="white" stroke="#6f929c"/>
+<rect x="728" y="485" width="280" height="37" fill="#175568"/>
+<text x="740" y="510" font-size="19" fill="white" font-weight="bold">messages</text>
+<text x="740" y="545" font-size="16" fill="#172f3c" font-weight="normal">id</text>
+<text x="878" y="545" font-size="13" fill="#486575" font-weight="normal">bigint</text>
+<text x="953" y="545" font-size="12" fill="#8b4a18" font-weight="bold">PK</text>
+<text x="740" y="570" font-size="16" fill="#172f3c" font-weight="normal">conversation_id</text>
+<text x="878" y="570" font-size="13" fill="#486575" font-weight="normal">uuid</text>
+<text x="953" y="570" font-size="12" fill="#8b4a18" font-weight="bold">FK</text>
+<text x="740" y="595" font-size="16" fill="#172f3c" font-weight="normal">role</text>
+<text x="878" y="595" font-size="13" fill="#486575" font-weight="normal">text</text>
+<text x="953" y="595" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="740" y="620" font-size="16" fill="#172f3c" font-weight="normal">text</text>
+<text x="878" y="620" font-size="13" fill="#486575" font-weight="normal">text</text>
+<text x="953" y="620" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="740" y="645" font-size="16" fill="#172f3c" font-weight="normal">mode</text>
+<text x="878" y="645" font-size="13" fill="#486575" font-weight="normal">text</text>
+<text x="953" y="645" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="740" y="670" font-size="16" fill="#172f3c" font-weight="normal">created_at</text>
+<text x="878" y="670" font-size="13" fill="#486575" font-weight="normal">timestamptz</text>
+<text x="953" y="670" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<rect x="383" y="485" width="280" height="102" fill="white" stroke="#6f929c"/>
+<rect x="383" y="485" width="280" height="37" fill="#175568"/>
+<text x="395" y="510" font-size="19" fill="white" font-weight="bold">answer_sources</text>
+<text x="395" y="545" font-size="16" fill="#172f3c" font-weight="normal">message_id</text>
+<text x="533" y="545" font-size="13" fill="#486575" font-weight="normal">bigint</text>
+<text x="608" y="545" font-size="12" fill="#8b4a18" font-weight="bold">PK/FK</text>
+<text x="395" y="570" font-size="16" fill="#172f3c" font-weight="normal">chunk_id</text>
+<text x="533" y="570" font-size="13" fill="#486575" font-weight="normal">bigint</text>
+<text x="608" y="570" font-size="12" fill="#8b4a18" font-weight="bold">PK/FK</text>
+<rect x="383" y="795" width="280" height="252" fill="white" stroke="#6f929c"/>
+<rect x="383" y="795" width="280" height="37" fill="#175568"/>
+<text x="395" y="820" font-size="19" fill="white" font-weight="bold">source_snapshots</text>
+<text x="395" y="855" font-size="16" fill="#172f3c" font-weight="normal">id</text>
+<text x="533" y="855" font-size="13" fill="#486575" font-weight="normal">bigint</text>
+<text x="608" y="855" font-size="12" fill="#8b4a18" font-weight="bold">PK</text>
+<text x="395" y="880" font-size="16" fill="#172f3c" font-weight="normal">portal_file_id</text>
+<text x="533" y="880" font-size="13" fill="#486575" font-weight="normal">uuid</text>
+<text x="608" y="880" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="395" y="905" font-size="16" fill="#172f3c" font-weight="normal">material_id</text>
+<text x="533" y="905" font-size="13" fill="#486575" font-weight="normal">integer</text>
+<text x="608" y="905" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="395" y="930" font-size="16" fill="#172f3c" font-weight="normal">version</text>
+<text x="533" y="930" font-size="13" fill="#486575" font-weight="normal">integer</text>
+<text x="608" y="930" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="395" y="955" font-size="16" fill="#172f3c" font-weight="normal">page</text>
+<text x="533" y="955" font-size="13" fill="#486575" font-weight="normal">integer</text>
+<text x="608" y="955" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="395" y="980" font-size="16" fill="#172f3c" font-weight="normal">title</text>
+<text x="533" y="980" font-size="13" fill="#486575" font-weight="normal">text</text>
+<text x="608" y="980" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="395" y="1005" font-size="16" fill="#172f3c" font-weight="normal">content</text>
+<text x="533" y="1005" font-size="13" fill="#486575" font-weight="normal">text</text>
+<text x="608" y="1005" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="395" y="1030" font-size="16" fill="#172f3c" font-weight="normal">content_hash</text>
+<text x="533" y="1030" font-size="13" fill="#486575" font-weight="normal">bytea</text>
+<text x="608" y="1030" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<rect x="728" y="795" width="280" height="152" fill="white" stroke="#6f929c"/>
+<rect x="728" y="795" width="280" height="37" fill="#175568"/>
+<text x="740" y="820" font-size="19" fill="white" font-weight="bold">answer_citations</text>
+<text x="740" y="855" font-size="16" fill="#172f3c" font-weight="normal">message_id</text>
+<text x="878" y="855" font-size="13" fill="#486575" font-weight="normal">bigint</text>
+<text x="953" y="855" font-size="12" fill="#8b4a18" font-weight="bold">PK/FK</text>
+<text x="740" y="880" font-size="16" fill="#172f3c" font-weight="normal">citation_no</text>
+<text x="878" y="880" font-size="13" fill="#486575" font-weight="normal">integer</text>
+<text x="953" y="880" font-size="12" fill="#8b4a18" font-weight="bold">PK</text>
+<text x="740" y="905" font-size="16" fill="#172f3c" font-weight="normal">snapshot_id</text>
+<text x="878" y="905" font-size="13" fill="#486575" font-weight="normal">bigint</text>
+<text x="953" y="905" font-size="12" fill="#8b4a18" font-weight="bold">FK</text>
+<text x="740" y="930" font-size="16" fill="#172f3c" font-weight="normal">reconstructed</text>
+<text x="878" y="930" font-size="13" fill="#486575" font-weight="normal">boolean</text>
+<text x="953" y="930" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<rect x="1073" y="130" width="280" height="202" fill="white" stroke="#6f929c"/>
+<rect x="1073" y="130" width="280" height="37" fill="#175568"/>
+<text x="1085" y="155" font-size="19" fill="white" font-weight="bold">search_runs</text>
+<text x="1085" y="190" font-size="16" fill="#172f3c" font-weight="normal">id</text>
+<text x="1223" y="190" font-size="13" fill="#486575" font-weight="normal">bigint</text>
+<text x="1298" y="190" font-size="12" fill="#8b4a18" font-weight="bold">PK</text>
+<text x="1085" y="215" font-size="16" fill="#172f3c" font-weight="normal">owner_id</text>
+<text x="1223" y="215" font-size="13" fill="#486575" font-weight="normal">text</text>
+<text x="1298" y="215" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="1085" y="240" font-size="16" fill="#172f3c" font-weight="normal">query</text>
+<text x="1223" y="240" font-size="13" fill="#486575" font-weight="normal">text</text>
+<text x="1298" y="240" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="1085" y="265" font-size="16" fill="#172f3c" font-weight="normal">result_count</text>
+<text x="1223" y="265" font-size="13" fill="#486575" font-weight="normal">integer</text>
+<text x="1298" y="265" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="1085" y="290" font-size="16" fill="#172f3c" font-weight="normal">elapsed_ms</text>
+<text x="1223" y="290" font-size="13" fill="#486575" font-weight="normal">integer</text>
+<text x="1298" y="290" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="1085" y="315" font-size="16" fill="#172f3c" font-weight="normal">created_at</text>
+<text x="1223" y="315" font-size="13" fill="#486575" font-weight="normal">timestamptz</text>
+<text x="1298" y="315" font-size="12" fill="#8b4a18" font-weight="bold"></text>
+<text x="367" y="186" font-size="12" fill="#172f3c" font-weight="normal">N</text>
+<text x="322" y="202" font-size="12" fill="#172f3c" font-weight="normal">1</text>
+<path d="M 383 192 H 350 V 208 H 318" fill="none" stroke="#407785" stroke-width="2"/>
+<text x="712" y="186" font-size="12" fill="#172f3c" font-weight="normal">N</text>
+<text x="667" y="202" font-size="12" fill="#172f3c" font-weight="normal">1</text>
+<path d="M 728 192 H 695 V 208 H 663" fill="none" stroke="#407785" stroke-width="2"/>
+<text x="1012" y="541" font-size="12" fill="#172f3c" font-weight="normal">N</text>
+<text x="1060" y="557" font-size="12" fill="#172f3c" font-weight="normal">1</text>
+<path d="M 1008 547 H 1040 V 563 H 1073" fill="none" stroke="#407785" stroke-width="2"/>
+<text x="667" y="541" font-size="12" fill="#172f3c" font-weight="normal">N</text>
+<text x="715" y="557" font-size="12" fill="#172f3c" font-weight="normal">1</text>
+<path d="M 663 547 H 695 V 563 H 728" fill="none" stroke="#407785" stroke-width="2"/>
+<text x="504" y="477" font-size="12" fill="#172f3c" font-weight="normal">N</text>
+<text x="533" y="347" font-size="12" fill="#172f3c" font-weight="normal">1</text>
+<path d="M 499 485 V 408 H 529 V 332" fill="none" stroke="#407785" stroke-width="2"/>
+<text x="849" y="787" font-size="12" fill="#172f3c" font-weight="normal">N</text>
+<text x="878" y="702" font-size="12" fill="#172f3c" font-weight="normal">1</text>
+<path d="M 844 795 V 741 H 874 V 687" fill="none" stroke="#407785" stroke-width="2"/>
+<text x="712" y="851" font-size="12" fill="#172f3c" font-weight="normal">N</text>
+<text x="667" y="867" font-size="12" fill="#172f3c" font-weight="normal">1</text>
+<path d="M 728 857 H 695 V 873 H 663" fill="none" stroke="#407785" stroke-width="2"/>
+<text x="38" y="1120" font-size="16" fill="#172f3c" font-weight="normal">PK — первичный ключ   ·   FK — внешний ключ   ·   Внешние идентификаторы портала хранятся без межбазовых связей.</text>
+</g></svg>
