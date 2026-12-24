@@ -5,7 +5,7 @@ INSERT INTO documents (portal_file_id, material_id, title, version, checksum) VA
 INSERT INTO chunks (document_id, page, ordinal, content)
 SELECT d.id, sample.page, 0, sample.content
 FROM documents d CROSS JOIN (VALUES
- (3, 'Транзакция объединяет несколько операций. Команда COMMIT фиксирует изменения.'),
+ (3, 'Команды BEGIN и COMMIT открывают и завершают блок операций. COMMIT фиксирует изменения.'),
  (4, 'ROLLBACK отменяет изменения незавершённой транзакции.')
 ) AS sample(page, content)
 WHERE d.material_id=1;
